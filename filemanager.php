@@ -789,7 +789,7 @@ class U {
   public static function html_header($title, $class){
   ?>
   <!doctype html><!-- www.files.gallery -->
-  <html class="<?php echo $class; ?>" data-theme="contrast">
+  <html class="<?php echo $class; ?>" data-theme="dark">
     <script>
 
     // fail-safe localStorage helper function
@@ -804,7 +804,7 @@ class U {
     // get theme from localStorage or system default
     let theme = storage('files:theme') || 'dark';
 
-    // if theme is not 'contrast' (default theme) then must data-theme in <html>
+    // if theme is not (default theme) then must data-theme in <html>
     if(theme !== 'contrast') document.documentElement.dataset.theme = theme;
     </script>
     <head>
